@@ -5,4 +5,8 @@ marks = {
     0: "Happy"
 }
 # print(marks.items())
-print(marks.keys())
+# print(marks.keys())
+# print(marks.values())
+# marks.update({"Harry": 99, "Cr": 92})
+# print(marks)
+print(marks.get("Thor"))
